@@ -1,12 +1,12 @@
-People Copilot Lab
+# People Copilot Lab
 
-Human-centred HR | UK Employment Compliance | Responsible AI
+***Human-centred HR | UK Employment Compliance | Responsible AI***
 
 People Copilot Lab is an independent initiative exploring the practical application of artificial intelligence across the HR profession, with a strong focus on UK employment legislation and evidence-based people practices.
 
 As a CIPD-qualified HR professional, I am developing a portfolio of HR copilots designed to support informed decision-making, operational effectiveness and positive employee outcomes.
 
-Areas of focus
+## Areas of focus
 
 * Employee Relations and Employment Law
 * Talent Acquisition and Onboarding
@@ -26,7 +26,7 @@ The portfolio draws upon:
 * Equality Act 2010
 * UK GDPR and ICO guidance
 
-Responsible AI principles
+## Responsible AI principles
 
 * Human accountability and professional judgement
 * Fairness, transparency and inclusion
@@ -34,7 +34,7 @@ Responsible AI principles
 * Evidence-based recommendations
 * Continuous evaluation and improvement
 
-Purpose
+## Purpose
 
 To bridge the gap between HR professional practice and emerging AI capabilities, developing practical solutions that support people professionals without replacing human judgement.
 
